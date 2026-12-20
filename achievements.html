@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ผลงานและรางวัล | โรงเรียนดารุลมาอาเรฟมูลนิธิ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        fontFamily: { prompt: ['Prompt', 'sans-serif'] },
+        colors: { navy: { DEFAULT: '#1e3a8a', dark: '#172554', light: '#1e40af' }, gold: { DEFAULT: '#facc15', deep: '#d97706' }, emerald: { DEFAULT: '#15803d', dark: '#166534' } }
+      }}
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Prompt', sans-serif; }
+    .islamic-pattern { background-color:#fff; background-image: radial-gradient(circle at 100% 150%,#1e3a8a10 24%,#fff 24%,#fff 28%,#1e3a8a10 28%,#1e3a8a10 36%,#fff 36%,#fff 40%,transparent 40%),radial-gradient(circle at 0 150%,#1e3a8a10 24%,#fff 24%,#fff 28%,#1e3a8a10 28%,#1e3a8a10 36%,#fff 36%,#fff 40%,transparent 40%),radial-gradient(circle at 50% 100%,#facc1510 10%,transparent 10%,transparent 20%,#facc1510 20%,#facc1510 30%,transparent 30%); background-size:60px 60px; }
+    .islamic-pattern-dark { background-color:#172554; background-image: radial-gradient(circle at 100% 150%,#facc1515 24%,#172554 24%,#172554 28%,#facc1515 28%,#facc1515 36%,#172554 36%,#172554 40%,transparent 40%),radial-gradient(circle at 0 150%,#facc1515 24%,#172554 24%,#172554 28%,#facc1515 28%,#facc1515 36%,#172554 36%,#172554 40%,transparent 40%),radial-gradient(circle at 50% 100%,#ffffff08 10%,transparent 10%,transparent 20%,#ffffff08 20%,#ffffff08 30%,transparent 30%); background-size:60px 60px; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b-4 border-gold shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="โลโก้.jpg" alt="ตราโรงเรียน" class="w-14 h-14 object-contain rounded-full ring-2 ring-gold/70 group-hover:ring-gold transition" />
+          <div class="leading-tight">
+            <p class="font-bold text-navy text-sm sm:text-base">โรงเรียนดารุลมาอาเรฟมูลนิธิ</p>
+            <p class="text-[11px] sm:text-xs text-emerald font-medium tracking-wide">DARULMAARIF FOUNDATION SCHOOL</p>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-medium">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">หน้าแรก</a>
+          <a href="executives.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ทีมผู้บริหาร</a>
+          <a href="activities.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">กิจกรรม</a>
+          <a href="departments.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">แผนกวิชา</a>
+          <a href="pr.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ประชาสัมพันธ์</a>
+          <a href="news.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ข่าวสาร</a>
+          <a href="achievements.html" class="px-3 py-2 rounded-lg text-navy bg-gold/15 font-semibold">ผลงาน</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ติดต่อ</a>
+          <a href="pr.html" class="ml-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-deep to-gold text-navy-dark font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">สมัครเรียน 2570</a>
+        </nav>
+        <button id="menuBtn" class="lg:hidden p-2 rounded-lg text-navy hover:bg-gold/10" aria-label="เปิดเมนู">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pb-4">
+      <div class="flex flex-col gap-1 pt-2 text-sm font-medium">
+        <a href="index.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">หน้าแรก</a>
+        <a href="executives.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ทีมผู้บริหาร</a>
+        <a href="activities.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">กิจกรรม</a>
+        <a href="departments.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">แผนกวิชา</a>
+        <a href="pr.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ประชาสัมพันธ์</a>
+        <a href="news.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ข่าวสาร</a>
+        <a href="achievements.html" class="px-3 py-2.5 rounded-lg text-navy bg-gold/15 font-semibold">ผลงาน</a>
+        <a href="contact.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ติดต่อ</a>
+        <a href="pr.html" class="mt-2 text-center px-5 py-3 rounded-full bg-gradient-to-r from-gold-deep to-gold text-navy-dark font-bold shadow">สมัครเรียน 2570</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="bg-navy-dark relative overflow-hidden py-16 lg:py-20">
+    <div class="absolute inset-0 islamic-pattern-dark opacity-60"></div>
+    <div class="relative max-w-7xl mx-auto px-4 lg:px-8 text-white">
+      <nav class="text-sm text-white/60 mb-3"><a href="index.html" class="hover:text-gold">หน้าแรก</a> / <span class="text-gold">ผลงาน</span></nav>
+      <h1 class="text-3xl lg:text-5xl font-extrabold">ผลงานและรางวัล</h1>
+      <p class="text-white/80 mt-3 max-w-2xl">ความภาคภูมิใจของนักเรียน ครู และโรงเรียน จากงานมหกรรมวิชาการโรงเรียนเอกชนจังหวัดสตูล ประจำปี 2569</p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="py-16 lg:py-20 islamic-pattern">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-6 mb-12">
+        <div class="bg-white rounded-2xl p-6 text-center border-t-8 border-navy shadow-md">
+          <p class="text-4xl sm:text-5xl font-extrabold text-navy">55</p>
+          <p class="text-sm text-gray-600 mt-1">รายการรางวัลรวม</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center border-t-8 border-gold shadow-md">
+          <p class="text-4xl sm:text-5xl font-extrabold text-gold-deep">9</p>
+          <p class="text-sm text-gray-600 mt-1">ชนะเลิศ</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center border-t-8 border-gold shadow-md">
+          <p class="text-4xl sm:text-5xl font-extrabold text-gold-deep">26</p>
+          <p class="text-sm text-gray-600 mt-1">เหรียญทอง</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center border-t-8 border-emerald shadow-md">
+          <p class="text-4xl sm:text-5xl font-extrabold text-emerald-dark">14</p>
+          <p class="text-sm text-gray-600 mt-1">เหรียญเงิน</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center border-t-8 border-gold-deep shadow-md col-span-2 lg:col-span-1">
+          <p class="text-4xl sm:text-5xl font-extrabold text-gold-deep">6</p>
+          <p class="text-sm text-gray-600 mt-1">เหรียญทองแดง</p>
+        </div>
+      </div>
+
+      <!-- HIGHLIGHT CARDS -->
+      <h2 class="text-2xl lg:text-3xl font-extrabold text-navy mb-6 text-center">ผลงานดีเด่น</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white text-gray-800 rounded-2xl p-6 shadow-lg border-l-8 border-gold">
+          <div class="flex items-center gap-2 text-gold-deep font-bold text-sm mb-2">
+            <span class="text-xl">🏆</span> เหรียญทอง รองชนะเลิศอันดับ 1
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">การแข่งขันออกแบบสิ่งของเครื่องใช้ด้วยโปรแกรมคอมพิวเตอร์</h3>
+          <p class="text-sm text-gray-600">ระดับชั้นมัธยมศึกษาปีที่ 1–3</p>
+          <div class="mt-4 pt-4 border-t border-gray-100 text-sm text-gray-600">
+            <p>🎉 ขอแสดงความยินดีแก่นักเรียนและครูผู้ฝึกซ้อม</p>
+            <p class="font-semibold text-navy">ครูผู้ฝึกซ้อม: นายนัจญมีน ยะระ</p>
+          </div>
+        </div>
+
+        <div class="bg-white text-gray-800 rounded-2xl p-6 shadow-lg border-l-8 border-emerald">
+          <div class="flex items-center gap-2 text-emerald-dark font-bold text-sm mb-2">
+            <span class="text-xl">🥉</span> เหรียญทองแดง
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">การแข่งขันออกแบบสิ่งของเครื่องใช้ด้วยโปรแกรมคอมพิวเตอร์</h3>
+          <p class="text-sm text-gray-600">ระดับชั้นมัธยมศึกษาปีที่ 4–6</p>
+          <div class="mt-4 pt-4 border-t border-gray-100 text-sm text-gray-600">
+            <p>🎉 ขอแสดงความยินดีแก่นักเรียนและครูผู้ฝึกซ้อม</p>
+            <p class="font-semibold text-navy">ครูผู้ฝึกซ้อม: นายนัจญมีน ยะระ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARD TABLE -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-extrabold text-navy mb-6 text-center">สรุปผลรางวัลงานมหกรรมวิชาการ 2569</h2>
+      <div class="overflow-x-auto rounded-2xl shadow-md border border-gray-100">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-navy text-white">
+            <tr>
+              <th class="px-6 py-4 font-semibold">ประเภท</th>
+              <th class="px-6 py-4 font-semibold text-center">จำนวน</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr class="hover:bg-gold/5"><td class="px-6 py-4">รางวัลชนะเลิศ</td><td class="px-6 py-4 text-center font-bold text-gold-deep">9 รายการ</td></tr>
+            <tr class="hover:bg-gold/5"><td class="px-6 py-4">เหรียญทอง</td><td class="px-6 py-4 text-center font-bold text-gold-deep">26 เหรียญ</td></tr>
+            <tr class="hover:bg-gold/5"><td class="px-6 py-4">เหรียญเงิน</td><td class="px-6 py-4 text-center font-bold text-emerald-dark">14 เหรียญ</td></tr>
+            <tr class="hover:bg-gold/5"><td class="px-6 py-4">เหรียญทองแดง</td><td class="px-6 py-4 text-center font-bold text-gold-deep">6 เหรียญ</td></tr>
+            <tr class="bg-navy/5 font-bold"><td class="px-6 py-4 text-navy">รวมทั้งหมด</td><td class="px-6 py-4 text-center text-navy">55 รายการ</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark text-white/90 pt-14 pb-6 relative">
+    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-gold-deep via-gold to-gold-deep"></div>
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <img src="logo.jpg" alt="ตราโรงเรียน" class="w-14 h-14 rounded-full bg-white object-contain ring-2 ring-gold" />
+            <div><p class="font-bold text-base leading-tight">โรงเรียนดารุลมาอาเรฟมูลนิธิ</p><p class="text-xs text-gold tracking-wide">DARULMAARIF FOUNDATION SCHOOL</p></div>
+          </div>
+          <p class="text-sm text-white/70 leading-relaxed">บ้านแห่งความรู้ ประตูสู่ความสำเร็จ<br />สถานที่บ่มเพาะเมล็ด สู่ความเป็นเพชรเม็ดงาม</p>
+        </div>
+        <div>
+          <h3 class="text-gold font-bold text-lg mb-4">ติดต่อเรา</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex gap-3"><span class="text-gold shrink-0">📍</span><span>เลขที่ 115 หมู่ที่ 8 ตำบลควนสตอ อำเภอควนโดน จังหวัดสตูล 91160</span></li>
+            <li class="flex gap-3"><span class="text-gold shrink-0">📞</span><span>โทร/โทรสาร: <a href="tel:074795243" class="hover:text-gold">074-795243</a></span></li>
+            <li class="flex gap-3"><span class="text-gold shrink-0">✉️</span><a href="mailto:khairiyah_satun@hotmail.com" class="hover:text-gold break-all">khairiyah_satun@hotmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-gold font-bold text-lg mb-4">ติดตามเรา</h3>
+          <div class="space-y-3">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition group"><span class="w-10 h-10 rounded-full bg-[#1877f2] flex items-center justify-center text-white font-bold shrink-0">f</span><span class="text-sm group-hover:text-gold transition">โรงเรียนดารุลมาอาเรฟมูลนิธิ</span></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition group"><span class="w-10 h-10 rounded-full bg-[#1877f2] flex items-center justify-center text-white font-bold shrink-0">f</span><span class="text-sm group-hover:text-gold transition">โรงเรียนดารุลมาอาเรฟมูลนิธิ - แผนกอนุบาล-ประถมศึกษา</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 mt-10 pt-6 text-center text-xs text-white/50">© <span id="year"></span> โรงเรียนดารุลมาอาเรฟมูลนิธิ. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

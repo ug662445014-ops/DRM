@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ประชาสัมพันธ์และสมัครเรียน | โรงเรียนดารุลมาอาเรฟมูลนิธิ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        fontFamily: { prompt: ['Prompt', 'sans-serif'] },
+        colors: { navy: { DEFAULT: '#1e3a8a', dark: '#172554', light: '#1e40af' }, gold: { DEFAULT: '#facc15', deep: '#d97706' }, emerald: { DEFAULT: '#15803d', dark: '#166534' } }
+      }}
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Prompt', sans-serif; }
+    .islamic-pattern { background-color:#fff; background-image: radial-gradient(circle at 100% 150%,#1e3a8a10 24%,#fff 24%,#fff 28%,#1e3a8a10 28%,#1e3a8a10 36%,#fff 36%,#fff 40%,transparent 40%),radial-gradient(circle at 0 150%,#1e3a8a10 24%,#fff 24%,#fff 28%,#1e3a8a10 28%,#1e3a8a10 36%,#fff 36%,#fff 40%,transparent 40%),radial-gradient(circle at 50% 100%,#facc1510 10%,transparent 10%,transparent 20%,#facc1510 20%,#facc1510 30%,transparent 30%); background-size:60px 60px; }
+    .islamic-pattern-dark { background-color:#172554; background-image: radial-gradient(circle at 100% 150%,#facc1515 24%,#172554 24%,#172554 28%,#facc1515 28%,#facc1515 36%,#172554 36%,#172554 40%,transparent 40%),radial-gradient(circle at 0 150%,#facc1515 24%,#172554 24%,#172554 28%,#facc1515 28%,#facc1515 36%,#172554 36%,#172554 40%,transparent 40%),radial-gradient(circle at 50% 100%,#ffffff08 10%,transparent 10%,transparent 20%,#ffffff08 20%,#ffffff08 30%,transparent 30%); background-size:60px 60px; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b-4 border-gold shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="โลโก้.jpg" alt="ตราโรงเรียน" class="w-14 h-14 object-contain rounded-full ring-2 ring-gold/70 group-hover:ring-gold transition" />
+          <div class="leading-tight">
+            <p class="font-bold text-navy text-sm sm:text-base">โรงเรียนดารุลมาอาเรฟมูลนิธิ</p>
+            <p class="text-[11px] sm:text-xs text-emerald font-medium tracking-wide">DARULMAARIF FOUNDATION SCHOOL</p>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-medium">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">หน้าแรก</a>
+          <a href="executives.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ทีมผู้บริหาร</a>
+          <a href="activities.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">กิจกรรม</a>
+          <a href="departments.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">แผนกวิชา</a>
+          <a href="pr.html" class="px-3 py-2 rounded-lg text-navy bg-gold/15 font-semibold">ประชาสัมพันธ์</a>
+          <a href="news.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ข่าวสาร</a>
+          <a href="achievements.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ผลงาน</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg text-gray-700 hover:text-navy hover:bg-gold/10 transition">ติดต่อ</a>
+          <a href="pr.html" class="ml-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-deep to-gold text-navy-dark font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">สมัครเรียน 2570</a>
+        </nav>
+        <button id="menuBtn" class="lg:hidden p-2 rounded-lg text-navy hover:bg-gold/10" aria-label="เปิดเมนู">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pb-4">
+      <div class="flex flex-col gap-1 pt-2 text-sm font-medium">
+        <a href="index.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">หน้าแรก</a>
+        <a href="executives.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ทีมผู้บริหาร</a>
+        <a href="activities.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">กิจกรรม</a>
+        <a href="departments.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">แผนกวิชา</a>
+        <a href="pr.html" class="px-3 py-2.5 rounded-lg text-navy bg-gold/15 font-semibold">ประชาสัมพันธ์</a>
+        <a href="news.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ข่าวสาร</a>
+        <a href="achievements.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ผลงาน</a>
+        <a href="contact.html" class="px-3 py-2.5 rounded-lg hover:bg-gold/10">ติดต่อ</a>
+        <a href="pr.html" class="mt-2 text-center px-5 py-3 rounded-full bg-gradient-to-r from-gold-deep to-gold text-navy-dark font-bold shadow">สมัครเรียน 2570</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO / BANNER -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="สมัครนักเรียน.jpg" alt="แบนเนอร์รับสมัครนักเรียน" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-navy-dark/95 via-navy/85 to-navy/40"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 lg:px-8 py-16 lg:py-24 text-white">
+      <span class="inline-block bg-gold text-navy-dark text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full mb-4 shadow">เปิดรับสมัคร • ปีการศึกษา 2570</span>
+      <h1 class="text-3xl lg:text-5xl font-extrabold leading-tight mb-3">ประชาสัมพันธ์และ<br class="sm:hidden" /> รับสมัครนักเรียนใหม่</h1>
+      <p class="text-white/90 max-w-2xl">เปิดรับนักเรียนบริบาล (อายุ 2 ปีขึ้นไป) ระดับอนุบาล และประถมศึกษาทุกชั้นปี</p>
+    </div>
+  </section>
+
+  <!-- KEY INFO -->
+  <section class="py-16 lg:py-20 islamic-pattern">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="bg-white rounded-2xl shadow-md p-6 border-t-8 border-gold">
+          <div class="flex items-center gap-3 mb-3"><span class="text-3xl">🎁</span><h3 class="text-lg font-bold text-navy">โปรโมชั่นพิเศษ</h3></div>
+          <p class="text-gray-600">รับกระเป๋านักเรียนฟรี เฉพาะ <strong class="text-emerald-dark">100 คนแรก</strong> เท่านั้น</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 border-t-8 border-emerald">
+          <div class="flex items-center gap-3 mb-3"><span class="text-3xl">📅</span><h3 class="text-lg font-bold text-navy">กำหนดการรับสมัคร</h3></div>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li>• เปิดรับสมัคร <strong>19–20 ธันวาคม 2569</strong></li>
+            <li>• สอบวัดความรู้พื้นฐาน <strong>26 ธันวาคม 2569</strong></li>
+            <li>• รายงานตัว <strong>3 มกราคม 2570</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="bg-white rounded-3xl shadow-lg p-6 sm:p-10 max-w-3xl mx-auto">
+        <h2 class="text-2xl font-extrabold text-navy mb-2 text-center">สมัครเรียนออนไลน์</h2>
+        <p class="text-center text-gray-500 text-sm mb-8">กรอกข้อมูลเพื่อให้เจ้าหน้าที่ติดต่อกลับ</p>
+
+        <form id="applyForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">ชื่อ–นามสกุล ผู้สมัคร</label>
+              <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:border-emerald focus:ring-2 focus:ring-emerald/30 outline-none" placeholder="ชื่อ–นามสกุล" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">ระดับชั้นที่สมัคร</label>
+              <select class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:border-emerald focus:ring-2 focus:ring-emerald/30 outline-none">
+                <option>นักเรียนบริบาล (อายุ 2 ปีขึ้นไป)</option>
+                <option>อนุบาล</option>
+                <option>ประถมศึกษา</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">เบอร์โทรผู้ปกครอง</label>
+              <input type="tel" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:border-emerald focus:ring-2 focus:ring-emerald/30 outline-none" placeholder="0XX-XXX-XXXX" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">อีเมล (ถ้ามี)</label>
+              <input type="email" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:border-emerald focus:ring-2 focus:ring-emerald/30 outline-none" placeholder="you@email.com" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-navy mb-1">หมายเหตุเพิ่มเติม</label>
+            <textarea rows="3" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:border-emerald focus:ring-2 focus:ring-emerald/30 outline-none" placeholder="ระบุข้อมูลเพิ่มเติม"></textarea>
+          </div>
+          <button type="submit" class="w-full px-6 py-3.5 rounded-full bg-gradient-to-r from-gold-deep to-gold text-navy-dark font-bold shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition">ส่งใบสมัคร</button>
+          <p id="formMsg" class="hidden text-center text-emerald-dark font-semibold text-sm">✅ ส่งใบสมัครเรียบร้อย เจ้าหน้าที่จะติดต่อกลับโดยเร็ว</p>
+        </form>
+      </div>
+
+      <!-- Contact -->
+      <div class="mt-10 grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        <a href="tel:0624782336" class="bg-emerald-dark text-white rounded-2xl p-6 text-center hover:bg-emerald transition shadow-md">
+          <p class="text-sm text-white/80">โทรสอบถาม (อนุบาล)</p>
+          <p class="text-xl font-bold text-gold">062-4782336</p>
+        </a>
+        <a href="tel:0847472136" class="bg-navy text-white rounded-2xl p-6 text-center hover:bg-navy-light transition shadow-md">
+          <p class="text-sm text-white/80">โทรสอบถาม (ประถมศึกษา)</p>
+          <p class="text-xl font-bold text-gold">084-7472136</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark text-white/90 pt-14 pb-6 relative">
+    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-gold-deep via-gold to-gold-deep"></div>
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <img src="logo.jpg" alt="ตราโรงเรียน" class="w-14 h-14 rounded-full bg-white object-contain ring-2 ring-gold" />
+            <div><p class="font-bold text-base leading-tight">โรงเรียนดารุลมาอาเรฟมูลนิธิ</p><p class="text-xs text-gold tracking-wide">DARULMAARIF FOUNDATION SCHOOL</p></div>
+          </div>
+          <p class="text-sm text-white/70 leading-relaxed">บ้านแห่งความรู้ ประตูสู่ความสำเร็จ<br />สถานที่บ่มเพาะเมล็ด สู่ความเป็นเพชรเม็ดงาม</p>
+        </div>
+        <div>
+          <h3 class="text-gold font-bold text-lg mb-4">ติดต่อเรา</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex gap-3"><span class="text-gold shrink-0">📍</span><span>เลขที่ 115 หมู่ที่ 8 ตำบลควนสตอ อำเภอควนโดน จังหวัดสตูล 91160</span></li>
+            <li class="flex gap-3"><span class="text-gold shrink-0">📞</span><span>โทร/โทรสาร: <a href="tel:074795243" class="hover:text-gold">074-795243</a></span></li>
+            <li class="flex gap-3"><span class="text-gold shrink-0">✉️</span><a href="mailto:khairiyah_satun@hotmail.com" class="hover:text-gold break-all">khairiyah_satun@hotmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-gold font-bold text-lg mb-4">ติดตามเรา</h3>
+          <div class="space-y-3">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition group"><span class="w-10 h-10 rounded-full bg-[#1877f2] flex items-center justify-center text-white font-bold shrink-0">f</span><span class="text-sm group-hover:text-gold transition">โรงเรียนดารุลมาอาเรฟมูลนิธิ</span></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition group"><span class="w-10 h-10 rounded-full bg-[#1877f2] flex items-center justify-center text-white font-bold shrink-0">f</span><span class="text-sm group-hover:text-gold transition">โรงเรียนดารุลมาอาเรฟมูลนิธิ - แผนกอนุบาล-ประถมศึกษา</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 mt-10 pt-6 text-center text-xs text-white/50">© <span id="year"></span> โรงเรียนดารุลมาอาเรฟมูลนิธิ. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('applyForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formMsg').classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
